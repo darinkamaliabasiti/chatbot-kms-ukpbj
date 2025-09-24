@@ -1,0 +1,169 @@
+{
+  "intents": [
+    {
+      "tag": "ukpbj",
+      "patterns": [
+        "Apa Kepanjangan dari UKPBJ",
+        "Apa itu UKPBJ",
+        "UKPBJ",
+        "Pengertian UKPBJ",
+        "Apa itu UKPBJ",
+        "Arti UKPBJ",
+        "Jelaskan mengenai UKPBJ"
+      ],
+      "responses": [
+        "UKPBJ (Unit Kerja Pengadaan Barang/Jasa) adalah unit organisasi di pemerintah daerah atau instansi yang dibentuk untuk mengelola dan melaksanakan pengadaan barang/jasa pemerintah secara lebih profesional, transparan, dan akuntabel."
+      ]
+    },
+    {
+      "tag": "dasar_hukum_ukpbj",
+      "patterns": [
+        "Dasar hukum UKPBJ",
+        "Sebutkan dasar hukum UKPBJ",
+        "Apa dasar hukum UKPBJ",
+        "Dasar dibentuknya UKPBJ",
+        "Dasar hukumnya",
+        "Sebutkan dasar hukumnya",
+        "Apa dasar hukumnya",
+        "Dasar hukum dibentuknya"
+      ],
+      "responses": [
+        "Peraturan Presiden No. 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah. Diperkuat dengan perubahannya, yaitu Perpres No. 12 Tahun 2021. LKPP (Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah) sebagai pembina nasional pengadaan juga menetapkan pedoman pembentukan UKPBJ."
+      ]
+    },
+    {
+      "tag": "tugas_ukpbj",
+      "patterns": [
+        "Tugas UKPBJ", 
+        "Apa tugas UKPBJ",
+        "Sebutkan tugas UKPBJ",
+        "Apa saja yang dilakukan UKPBJ",
+        "Apa tugasnya",
+        "Sebutkan tugasnya",
+        "Apa saja yang dilakukannya"
+      ],
+      "responses": [
+        "Menyelenggarakan seluruh proses pengadaan barang/jasa pemerintah, baik melalui e-purchasing, tender, maupun metode lainnya. Melakukan perencanaan pengadaan bersama perangkat daerah. Menjadi Pusat Keunggulan Pengadaan (Center of Excellence), yaitu bukan hanya melaksanakan tender, tetapi juga membina, mengawasi, dan meningkatkan kualitas SDM pengadaan. Mengelola Sistem Pengadaan Secara Elektronik (SPSE) di daerah/instansi.."
+      ]
+    },
+    {
+      "tag": "kms",
+      "patterns": [
+        "Apa Kepanjangan dari KMS",
+        "Apa itu KMS",
+        "KMS",
+        "Pengertian KMS",
+        "Arti KMS",
+        "Jelaskan mengenai KMS",
+        "Fungsi KMS",
+        "Manfaat KMS",
+        "Tujuan KMS",
+        "Contoh KMS",
+        "Kelebihan dan kekurangan KMS",
+        "Kenapa organisasi butuh KMS",
+        "Perbedaan KMS dengan CMS",
+        "Komponen KMS",
+        "Bagaimana cara kerja KMS"
+      ],
+      "responses": [
+        "Knowledge Management System (KMS) adalah sistem yang digunakan untuk mengelola pengetahuan dalam organisasi agar dapat dimanfaatkan secara efektif.",
+        "KMS merupakan singkatan dari Knowledge Management System, yaitu platform yang membantu organisasi mengumpulkan, menyimpan, mengorganisasi, dan membagikan pengetahuan.",
+        "KMS berfungsi untuk mempermudah akses dan pemanfaatan informasi sehingga kinerja individu maupun organisasi dapat meningkat.",
+        "Dengan KMS, pengetahuan yang biasanya tersebar di berbagai tempat bisa terdokumentasi dengan baik dan lebih mudah diakses kembali.",
+        "Secara sederhana, KMS adalah sistem yang dirancang untuk memastikan pengetahuan tidak hilang dan dapat digunakan ulang untuk pengambilan keputusan atau inovasi."
+      ]
+    }
+    ,
+    {
+      "tag": "kms_tutorial",
+      "patterns": [
+        "Bagaimana cara membuat akun di KMS?",
+        "Cara daftar akun KMS",
+        "Mengajukan pembuatan akun KMS",
+        "Bagaimana cara login ke KMS?",
+        "Cara masuk ke KMS",
+        "Saya lupa cara login KMS",
+        "Bagaimana cara mengakses fitur Q&A di KMS?",
+        "Cara menggunakan chatbot di KMS",
+        "Apa fungsi tombol simbol pesan di KMS?",
+        "Bagaimana cara melihat pengetahuan di KMS?",
+        "Cara akses fitur pengetahuan KMS",
+        "Bagaimana cara membuka detail pengetahuan?",
+        "Bagaimana cara melihat tutorial di KMS?",
+        "Cara akses fitur tutorial KMS",
+        "Bagaimana cara menambahkan komentar di KMS?",
+        "Bagaimana cara membalas komentar di KMS?",
+        "Cara menghapus komentar di KMS",
+        "Bagaimana cara menggunakan fitur komentar di KMS?",
+        "Bagaimana cara melihat template di KMS?",
+        "Cara unduh template dari KMS",
+        "Bagaimana cara membuka detail template di KMS?"
+      ],
+      "responses": [
+        "Untuk membuat akun di KMS, tekan tombol masuk di halaman utama lalu pilih 'Daftar di sini'. Isi data diri dan upload surat pengajuan pembuatan akun.",
+        "Untuk login ke KMS, tekan tombol masuk di halaman utama lalu masukkan email dan password yang sudah terdaftar.",
+        "Untuk mengakses fitur Q&A/Chatbot, tekan tombol simbol pesan di kanan bawah lalu ketik pertanyaan Anda.",
+        "Untuk melihat pengetahuan, tekan tombol Pengetahuan lalu pilih detail dari pengetahuan yang ingin dilihat.",
+        "Untuk melihat tutorial, tekan tombol Tutorial lalu pilih detail tutorial yang tersedia.",
+        "Untuk menambahkan komentar, tulis komentar di kolom bawah halaman detail pengetahuan atau tutorial lalu tekan Kirim.",
+        "Untuk membalas komentar, tekan tombol Balas, tulis balasan, lalu tekan Kirim Balasan.",
+        "Untuk menghapus komentar, tekan tombol Hapus lalu pilih 'Ya, hapus' jika sudah yakin.",
+        "Untuk melihat template, tekan tombol Template lalu pilih detail template. Jika ingin mengunduh, tekan tombol Unduh Docx."
+      ]
+    }
+    ,
+    {
+      "tag": "ekatalog_ppk",
+      "patterns": [
+        "Apa itu e-Katalog PPK?",
+        "Bagaimana cara masuk ke aplikasi e-Katalog?",
+        "Cara login ke e-Katalog PPK",
+        "Bagaimana cara melihat syarat dan ketentuan?",
+        "Bagaimana cara melihat daftar paket?",
+        "Cara menambahkan produk ke keranjang belanja",
+        "Bagaimana cara verifikasi penyedia?",
+        "Cara memproses paket dari keranjang",
+        "Apa itu detail paket?",
+        "Bagaimana cara melihat riwayat paket?",
+        "Bagaimana cara melihat riwayat negosiasi?",
+        "Cara membuat topik diskusi di e-Katalog",
+        "Bagaimana cara menjawab diskusi?",
+        "Bagaimana proses negosiasi di e-Katalog?",
+        "Cara generate dokumen riwayat negosiasi",
+        "Bagaimana cara persetujuan paket oleh PPK?",
+        "Bagaimana proses kontrak di e-Katalog?",
+        "Bagaimana cara penerimaan barang?",
+        "Bagaimana cara melakukan adendum kontrak?",
+        "Bagaimana cara persetujuan adendum kontrak?",
+        "Bagaimana cara melihat riwayat adendum kontrak?",
+        "Bagaimana cara verifikasi penyelesaian paket?",
+        "Bagaimana cara PPK merespon paket yang dibuat oleh PP?",
+        "Bagaimana cara logout dari e-Katalog?"
+      ],
+      "responses": [
+        "e-Katalog PPK adalah aplikasi elektronik untuk mendukung proses e-Purchasing pengadaan barang/jasa pemerintah.",
+        "Untuk login, akses SPSE, pilih Aplikasi e-Procurement lainnya, lalu masuk ke e-Purchasing v.5.",
+        "Untuk melihat syarat dan ketentuan, setelah login klik checkbox persetujuan pada halaman syarat & ketentuan lalu simpan.",
+        "Untuk menambahkan produk, pilih menu Etalase Produk, pilih kategori, filter produk, lalu klik tombol Beli.",
+        "Untuk verifikasi penyedia, buka keranjang, pilih produk, lalu klik Verifikasi Penyedia.",
+        "Untuk memproses paket, buka keranjang, pilih produk, lalu klik Buat Paket dan ikuti langkah-langkahnya.",
+        "Detail paket menampilkan informasi utama, dokumen persiapan, pemesan & PPK, penyedia, sumber dana, serta tab diskusi.",
+        "Riwayat paket bisa dilihat di halaman Detail Paket dengan klik Riwayat Paket.",
+        "Riwayat negosiasi bisa dilihat di halaman Detail Paket lalu klik Riwayat Negosiasi.",
+        "Untuk membuat diskusi, klik tab Diskusi pada Detail Paket lalu tulis topik.",
+        "Untuk menjawab diskusi, klik topik lalu masukkan jawaban.",
+        "Negosiasi dilakukan dengan mengisi harga, ongkos kirim, tanggal pengiriman, dan catatan, lalu klik Kirim Negosiasi.",
+        "Dokumen riwayat negosiasi dapat digenerate dari menu Detail Paket lalu pilih Cetak Riwayat Negosiasi.",
+        "Persetujuan paket oleh PPK dilakukan dengan membuka Detail Paket, lalu klik Proses Persetujuan Panitia.",
+        "Proses kontrak dapat dilakukan dengan menambah kontrak, mengunggah lampiran, lalu klik Kirim Kontrak.",
+        "Penerimaan dilakukan dengan membuat paket penerimaan, memilih produk pengiriman, lalu menyelesaikan proses penerimaan.",
+        "Adendum kontrak dapat diajukan dari menu Paket, pilih status Melakukan Pengiriman, lalu klik Butuh Adendum Kontrak.",
+        "Persetujuan adendum dilakukan dengan membuka Detail Adendum, lalu klik Terima Adendum Kontrak.",
+        "Riwayat adendum kontrak bisa dilihat dengan klik tombol Riwayat Adendum Kontrak di halaman Paket.",
+        "Untuk verifikasi penyelesaian, buka paket dengan status Verifikasi Penyelesaian, lalu klik Selesaikan Paket.",
+        "PPK dapat merespon paket dari PP dengan membuka Detail Paket dan klik Proses Persetujuan PPK.",
+        "Untuk keluar dari aplikasi, klik menu nama pengguna di pojok kanan atas lalu pilih Logout."
+      ]
+    }
+  ]
+}
